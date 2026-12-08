@@ -11,7 +11,9 @@ const SOURCE =
 
 const EXTRA = [
   "gelungen.es",
+  "eskalation.gelungen.es",
   "fire-trail-allgäu.de",
+  "schachmatt-mannheim.de",
   "schanzenlauf-oberstdorf.de",
   "schachmatt-ulm.de",
 ];
