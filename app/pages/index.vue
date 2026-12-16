@@ -24,6 +24,17 @@
 
           <p>Anspruchsvoll. Ungewöhnlich. Und ziemlich gelungen.</p>
         </div>
+
+        <article class="message mt-5">
+          <div class="message-body">
+            <blockquote>
+              <p>
+                Deine Wettkämpfe sind <mark>immer was Besonderes</mark> […]
+              </p>
+            </blockquote>
+            <p>— Petra (FF Weingarten)</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
