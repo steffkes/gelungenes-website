@@ -448,6 +448,17 @@
           sage, probiere ich es einfach mal aus.“
         </p>
 
+        <article class="message mt-4">
+          <div class="message-body">
+            <blockquote>
+              <p>
+                Cool, du hast aber auch <mark>immer verrückte Ideen.</mark> 👍🏻
+              </p>
+            </blockquote>
+            <p>— Kai (Kreisfeuerwehr Northeim)</p>
+          </div>
+        </article>
+
         <p class="mt-4">Fragen oder Ideen?</p>
 
         <p class="mt-4">
