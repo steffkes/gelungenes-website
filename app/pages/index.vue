@@ -331,6 +331,7 @@
           <span class="flags">
             <img src="/images/flags/de.svg" alt="Deutschland" title="Deutschland" />
             <img src="/images/flags/fr.svg" alt="Frankreich" title="Frankreich" />
+            <img src="/images/flags/it.svg" alt="Italien" title="Italien" />
             <img src="/images/flags/lu.svg" alt="Luxemburg" title="Luxemburg" />
             <img src="/images/flags/nl.svg" alt="Niederlande" title="Niederlande" />
             <img src="/images/flags/at.svg" alt="Österreich" title="Österreich" />
