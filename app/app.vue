@@ -111,6 +111,20 @@ html {
   border-radius: 4px;
 }
 
+.thanks .flags {
+  display: block;
+  margin-top: 0.4rem;
+}
+
+.thanks .flags img {
+  height: 1.2em;
+  width: auto;
+  margin: 0 0.35em 0.25em 0;
+  vertical-align: -0.1em;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
 .series-link {
   margin-top: 1rem;
 }

@@ -326,6 +326,21 @@
           </div>
         </div>
 
+        <p class="thanks is-size-5 mb-5">
+          Ein großes Dankeschön an alle, die bisher bei uns am Start waren – aus
+          <span class="flags">
+            <img src="/images/flags/de.svg" alt="Deutschland" title="Deutschland" />
+            <img src="/images/flags/fr.svg" alt="Frankreich" title="Frankreich" />
+            <img src="/images/flags/lu.svg" alt="Luxemburg" title="Luxemburg" />
+            <img src="/images/flags/nl.svg" alt="Niederlande" title="Niederlande" />
+            <img src="/images/flags/at.svg" alt="Österreich" title="Österreich" />
+            <img src="/images/flags/pl.svg" alt="Polen" title="Polen" />
+            <img src="/images/flags/ch.svg" alt="Schweiz" title="Schweiz" />
+            <img src="/images/flags/si.svg" alt="Slowenien" title="Slowenien" />
+            <img src="/images/flags/hu.svg" alt="Ungarn" title="Ungarn" />
+          </span>
+        </p>
+
         <p class="is-size-7 has-text-grey">
           Über die Wettkämpfe berichteten unter anderem BR24, Brisant, das SWR,
           die Brandwacht, die Tiroler Tageszeitung, L’essentiel, ulm-news und
