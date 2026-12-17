@@ -49,6 +49,13 @@ useHead({
   margin-top: 3rem;
 }
 
+/* Textabschnitte direkt unter einem Balken: Text auf gleicher Höhe wie in den Zeilen */
+@media screen and (min-width: 1024px) {
+  .hero + .section.py-6 {
+    padding-top: 3.75rem !important;
+  }
+}
+
 @media screen and (max-width: 1023px) {
   .row .column.is-4,
   .row .column.is-4 .section {
