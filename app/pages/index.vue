@@ -738,18 +738,9 @@
     </div>
   </section>
 
-  <div class="columns row about">
-    <div
-      class="column image is-4"
-      style="
-        background-image: url(images/stefan.jpg);
-        background-position-y: 55%;
-      "
-    >
-      &nbsp;
-    </div>
-    <div class="column is-6 is-offset-1">
-      <section class="section">
+  <section class="section py-6 about">
+    <div class="columns">
+      <div class="column is-10 is-offset-1">
         <h2 class="title">Stefan <span>Matheis</span></h2>
 
         <article class="message">
@@ -765,8 +756,9 @@
         </article>
 
         <p>
-          Hinter Gelungenes steckt Stefan Matheis, selbst Feuerwehrmann und seit
-          2020 in voller Montur bei Wettkämpfen am Start.
+          Hinter Gelungenes steckt Stefan Matheis, selbst Feuerwehrmann, seit
+          2020 in voller Montur bei Wettkämpfen am Start und seit 2023 selbst
+          Initiator und Organisator.
         </p>
 
         <p class="mt-4">
@@ -788,16 +780,39 @@
         </article>
 
         <p class="mt-4">
-          Fragen, Ideen oder ein Ort, der nach einem Wettkampf aussieht?
+          Ein Dank von ganzem Herzen geht an die, mit denen Stefan jede neue
+          Idee zuerst ausprobieren darf. Ihre Antwort ist „Ja“, noch bevor sie
+          fragen „Wann und wo?“: <strong>Claudio</strong>, <strong>Damian</strong>, <strong>Flo</strong>, <strong>Jasmin</strong>, <strong>Karsten</strong>, <strong>Petra</strong>, <strong>Steve</strong> und <strong>Tobi</strong>. Alle sind wichtig, jede und jeder mit
+          dem, was sie oder er beiträgt. Das gilt natürlich genauso für alle,
+          die hier nicht namentlich stehen – es sind schlichtweg zu viele.
         </p>
 
-        <p class="mt-4">
-          <a href="mailto:stefan@gelungen.es">stefan@gelungen.es</a> ·
-          <a href="tel:+4916097048114">0160 970 48 114</a>
-        </p>
-      </section>
+        <div class="columns is-mobile kontakt-block mt-5">
+          <div class="column is-4-mobile is-2-tablet">
+            <img src="/images/stefan.jpg" alt="Bild Stefan Matheis" />
+          </div>
+          <div class="column">
+            <p>Fragen, Ideen oder ein Ort, der nach einem Wettkampf aussieht?</p>
+            <p class="mt-4">
+              <strong>Stefan Matheis</strong><br />
+              <a href="mailto:stefan@gelungen.es" class="kontakt"
+                ><span>✉️</span
+                ><span
+                  ><span class="nowrap">stefan@</span><wbr /><span
+                    class="nowrap"
+                    >gelungen.es</span
+                  ></span
+                ></a
+              ><br />
+              <a href="tel:004916097048114" class="kontakt"
+                ><span>📞</span><span>+49 160 970 48 114</span></a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
 
   <section class="section py-6">
     <div class="columns">

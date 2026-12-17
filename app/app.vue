@@ -134,10 +134,14 @@ html {
   margin-bottom: 1.5rem;
 }
 
-@media screen and (max-width: 1023px) {
-  .row.about .column.image {
-    min-height: 40vh;
-  }
+/* Kontakt im Format des Kontakt-Footers aus dem competitions-layer */
+.kontakt {
+  display: inline-flex;
+  gap: 0.4em;
+}
+
+.nowrap {
+  white-space: nowrap;
 }
 
 .row.past .column.image {
