@@ -60,17 +60,18 @@ useHead({
   flex-direction: row-reverse;
 }
 
+/* Textmarker aus drei handgezogenen Strichen: streckt sich mit und bricht um */
 mark {
-  background-color: transparent;
-  background-image: url(/yellow_highlight_bold_05.svg);
-  background-position: 50% 50%;
-  background-repeat: no-repeat;
-  background-size: cover;
-  white-space: nowrap;
+  color: inherit;
+  background: url(/highlight_yellow.svg) 0 60% / 100% 1.1em no-repeat;
+  padding: 0 0.2em;
+  margin: 0 -0.15em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 mark.special {
-  background-image: url(/green_highlight_bold_05.svg);
+  background-image: url(/highlight_green.svg);
 }
 
 .title a {
