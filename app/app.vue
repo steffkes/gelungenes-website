@@ -62,7 +62,7 @@ useHead({
 
 /* Textmarker aus drei handgezogenen Strichen: streckt sich mit und bricht um */
 mark {
-  color: inherit;
+  color: #0a0a0a; /* auch im Dark Mode dunkel, die Markierung ist immer hell */
   background: url(/highlight_yellow.svg) 0 60% / 100% 1.1em no-repeat;
   padding: 0 0.2em;
   margin: 0 -0.15em;
