@@ -7,22 +7,26 @@
 
         <div class="content">
           <p>
-            Gelungenes macht außergewöhnliche Wettkämpfe für Feuerwehrleute,
-            egal ob Berufs-, Frei- oder Werkfeuerwehr, und für die
-            Atemschutzgeräteträger des THW. Gelaufen wird meist in voller
-            Ausrüstung, auf Strecken, die man sonst nicht zu Fuß nimmt: die
-            Skiflugschanze hinauf statt mit dem Aufzug, durchs Brandtreppenhaus
-            eines Hochhauses oder gegen eine Rolltreppe.
+            Gelungenes macht Wettkämpfe für Feuerwehrleute, egal ob Berufs-,
+            Frei- oder Werkfeuerwehr, und für die Atemschutzgeräteträger des
+            THW. Gelaufen wird meist in voller Ausrüstung, auf Strecken, die
+            sonst niemand zu Fuß nimmt: die Skiflugschanze hinauf statt mit dem
+            Aufzug, durchs gläserne Treppenhaus eines Hochhauses, auf den
+            zweithöchsten Kirchturm der Welt oder eine Rolltreppe hinauf,
+            während sie nach unten fährt.
           </p>
 
           <p>
-            Was 2023 mit dem Schanzenlauf Oberstdorf begann, ist inzwischen eine
-            Reihe ganz unterschiedlicher Wettkämpfe – vom Treppenlauf in
-            spektakulärer Kulisse bis zum Berglauf durch die Allgäuer
-            Landschaft.
+            Angefangen hat es 2023 mit dem Schanzenlauf Oberstdorf: 472
+            Feuerwehrleute aus sechs Ländern auf über 1.000 Stufen. Seitdem
+            kamen ein K.-o.-Duell im Treppenhaus, ein Lauf in den
+            Sonnenaufgang über München, der Ulmer Münsterturm und ein Berglauf
+            durchs Allgäu dazu. Am Start waren bisher Teams aus Deutschland,
+            Österreich, der Schweiz, Luxemburg, den Niederlanden, Ungarn und
+            Slowenien.
           </p>
 
-          <p>Anspruchsvoll. Ungewöhnlich. Und ziemlich gelungen.</p>
+          <p>Anspruchsvoll. Ungewöhnlich. Ziemlich gelungen.</p>
         </div>
 
         <article class="message mt-5">
@@ -197,11 +201,11 @@
         <p class="years is-size-6 has-text-grey">seit 2025</p>
 
         <p>
-          Beim Fire Trail geht Feuerwehrsport raus aus dem Gebäude und rauf auf
-          den Berg. Die Strecke führt vom Explorer Hotel über Treppen, Waldwege
-          und Steigungen bis zum Sportheim Böck auf rund 1.500 Metern Höhe.
-          Gelaufen wird mit kompletter Ausrüstung gegen die Uhr – mitten durch
-          die Landschaft rund um Nesselwang.
+          Feuerwehrsport raus aus dem Gebäude und rauf auf den Berg: vom
+          Explorer Hotel über den Wasserfallweg und durch die Bayernkurve
+          hinauf zum Sportheim Böck an der Alpspitze, auf rund 1.500 Metern.
+          Mit kompletter Ausrüstung, gegen die Uhr. Die Strecke ist öffentlich
+          zugänglich, wer anfeuern will, steht direkt am Weg.
         </p>
 
         <p class="series-link">
@@ -234,11 +238,11 @@
         <p class="years is-size-6 has-text-grey">seit 2026</p>
 
         <p>
-          560 Stufen führen vom Münsterplatz hinauf zum zweiten Kranz des Ulmer
-          Münsters – rund 102 Höhenmeter. Für die Feuerwehrwertung wird die
-          Strecke mit angeschlossenem Atemschutzgerät bewältigt. Ein Lauf mitten
-          durch eines der bekanntesten Wahrzeichen Ulms, bei dem vor allem eines
-          zählt: möglichst schnell nach oben.
+          Der zweithöchste Kirchturm der Welt, von innen: 560 Stufen und eine
+          Wendeltreppe vom Münsterplatz hinauf zum zweiten Kranz, 102
+          Höhenmeter. Gelaufen wird in voller Einsatzmontur mit angeschlossenem
+          Atemschutz, Einzelstart alle 30 Sekunden. Bei der ersten Ausgabe 2026
+          war der Schnellste nach 4:49 Minuten oben.
         </p>
       </section>
     </div>
@@ -268,14 +272,15 @@
                 Danke es war Mega schön heute! <mark>Genau meine Uhrzeit.</mark>
               </p>
             </blockquote>
-            <p>— Jasmin(FF Seukendorf)</p>
+            <p>— Jasmin (FF Seukendorf)</p>
           </div>
         </article>
 
         <p>
-          32 Stockwerke in den Highlight Towers – und das früh am Morgen. Bei
-          Munich Sunrise geht es durch die vollverglasten Treppenhäuser eines
-          der markantesten Gebäude Münchens.
+          Treppenlauf in den Sonnenaufgang: 32 Stockwerke in den Highlight
+          Towers, die Treppenhäuser komplett aus Glas. Gelaufen wird im
+          Zweiertrupp und entsprechend früh. Oben wartet München ohne Filter,
+          danach Kaffee. 2026 ging der Sieg an ein Team aus Slowenien.
         </p>
       </section>
     </div>
@@ -307,9 +312,11 @@
         </article>
 
         <p>
-          Bei Eskalation wird das Prinzip Treppenlauf einmal komplett neu
-          gedacht. Denn hier bewegt sich die Treppe selbst: Gelaufen wird auf
-          der Rolltreppe im MyZeil – nach oben, während sie nach unten fährt.
+          Hochhäuser, Skiflugschanzen, Kirchtürme: alles schon gelaufen. Bei
+          Eskalation kommt dir die Treppe entgegen. Gelaufen wird auf der
+          langen Rolltreppe im MyZeil, nach oben, während sie nach unten fährt.
+          Das gab's in Deutschland noch nie. Die Nullserie im Februar 2027 läuft
+          nur auf Einladung, ab 2028 ist die Treppe offen für alle.
           <strong>Rise Against the Machine.</strong>
         </p>
 
@@ -348,10 +355,10 @@
         </h2>
 
         <p>
-          Nach Nesselwang bekommt der Fire Trail eine zweite Station im Allgäu.
-          Immenstadt wird damit Teil der Serie, die Feuerwehrsport mit Berglauf
-          verbindet und die Herausforderung dorthin bringt, wo es nicht nur nach
-          oben, sondern auch durch die Landschaft geht.
+          Die zweite Station des Fire Trail: aus dem Tal durch Tobel und Wald,
+          vorbei an Wasserfällen und über Almwiesen hinauf Richtung Mittag. Mit
+          Blick über das Illertal bis zu den Allgäuer Alpen, mit kompletter
+          Ausrüstung und gegen die Uhr.
         </p>
 
         <p class="series-link">
@@ -378,10 +385,11 @@
         <h2 class="title">One Left <span>Mannheim</span></h2>
 
         <p>
-          Das Prinzip eines Backyard Ultras, nur eben im Treppenhaus des
-          Victoria-Turms: Zu jeder Runde geht es gemeinsam an den Start, wer es
-          nicht rechtzeitig wieder nach oben schafft, ist raus. Runde für Runde,
-          so lange, bis nur noch eine Person übrig ist.
+          Rauf, rüber, runter: Last One Standing im Victoria-Turm direkt am
+          Mannheimer Hauptbahnhof. Zu jeder Runde geht es gemeinsam an den
+          Start, und jede Stunde wird die Zeit pro Runde knapper. Wer nicht
+          rechtzeitig zurück ist, ist raus. Runde um Runde, bis in die Nacht,
+          bis nur noch eine Person steht.
         </p>
       </section>
     </div>
@@ -410,10 +418,10 @@
         </article>
 
         <p>
-          Die längste freistehende Rolltreppe Deutschlands: 58 Meter und 24
-          Höhenmeter am Ruhr Museum auf Zollverein. Erst läuft man sie im
-          Stillstand, im Finale fährt sie dann nach unten – und es geht trotzdem
-          rauf.
+          Die längste freistehende Rolltreppe Deutschlands: 58 Meter lang, 24
+          Meter hoch, orange, an der ehemaligen Kohlenwäsche im UNESCO-Welterbe
+          Zollverein. Erst läufst du sie im Stillstand. Im Finale fährt sie nach
+          unten, und du läufst trotzdem rauf.
         </p>
 
         <p class="series-link">
@@ -492,10 +500,12 @@
 
         <p>
           Über 1.000 Stufen, 162 Höhenmeter und 412 Meter Strecke: die
-          Heini-Klopfer-Skiflugschanze hinauf. Oben wartet nicht nur das Ziel,
-          sondern auch eine Aussicht, die man sich erst einmal verdienen muss.
-          Gelungenes hat den Schanzenlauf 2023 organisiert, inzwischen richtet
-          ihn die Feuerwehr Oberstdorf selbst aus.
+          Heini-Klopfer-Skiflugschanze hinauf. Oben wartet eine Aussicht, die
+          man sich erst verdienen muss. Bei der Premiere 2023 liefen 236
+          Zweierteams aus sechs Ländern, die Pokale überreichten die
+          Skispringer Karl Geiger und Katharina Schmid. Gelungenes hat den
+          Schanzenlauf 2023 organisiert, inzwischen richtet ihn die Feuerwehr
+          Oberstdorf selbst aus.
         </p>
       </section>
     </div>
@@ -525,11 +535,11 @@
         </article>
 
         <p>
-          18 Stockwerke, acht mögliche Durchgänge und immer nur zwei Teams
-          gleichzeitig im direkten Duell: Schachmatt Ulm war ein
-          K.-o.-Treppenlauf. Wer schneller oben war, kam weiter – wer verlor,
-          war raus. Gelaufen wurde im Zweierteam und in kompletter
-          Einsatzkleidung mit Atemschutzgerät auf dem Rücken.
+          Zwei Treppenhäuser nebeneinander, 18 Stockwerke, immer zwei Teams im
+          direkten Duell: Wer zuerst oben war, kam weiter, wer verlor, war raus.
+          Das Siegerteam hatte nach acht Durchgängen rund 2.400 Stufen in den
+          Beinen. Gelaufen wurde im Zweierteam, in kompletter Einsatzkleidung
+          mit Atemschutzgerät. Am Start waren über 100 Teams.
         </p>
       </section>
     </div>
@@ -596,7 +606,9 @@
           </div>
         </article>
 
-        <p class="mt-4">Fragen oder Ideen?</p>
+        <p class="mt-4">
+          Fragen, Ideen oder ein Ort, der nach einem Wettkampf aussieht?
+        </p>
 
         <p class="mt-4">
           <a href="mailto:stefan@gelungen.es">stefan@gelungen.es</a> ·
@@ -610,7 +622,7 @@
     <div class="columns">
       <div class="column is-10 is-offset-1">
         <div class="content">
-          <p>Und das war erst der Anfang.</p>
+          <p>Das war erst der Anfang.</p>
 
           <p><mark class="special">Mal sehen, was als Nächstes kommt.</mark></p>
         </div>
