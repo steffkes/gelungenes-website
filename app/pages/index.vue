@@ -56,7 +56,7 @@
     </div>
   </section>
 
-  <section class="section py-6">
+  <section class="section py-6 voices">
     <div class="columns">
       <div class="column is-10 is-offset-1">
         <div class="columns is-multiline is-variable is-8 press">
@@ -74,7 +74,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Ein absolut genialer Wettkampf mit einem unglaublich kreativen Konzept!“</p>
+                  <p>„Ein absolut genialer Wettkampf mit einem <mark>unglaublich kreativen Konzept</mark>!“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.instagram.com/reel/DGOLJejsxPf/">@e_langenhahn</a> auf Instagram über Schachmatt Ulm 2025
@@ -96,7 +96,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Eine durchaus gelungene Veranstaltung von Anfang bis Ende – vielen Dank, Stefan, für die Möglichkeit!“</p>
+                  <p>„Eine durchaus <mark class="special">gelungene Veranstaltung</mark> von Anfang bis Ende – vielen Dank, Stefan, für die Möglichkeit!“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.instagram.com/p/DQJjUUICKqr/">@hagen.fire</a> auf Instagram über den Fire Trail Nesselwang 2025
@@ -118,7 +118,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„[…] mit einem beeindruckenden Blick über das morgendliche München belohnt – ein Moment, den wir so schnell nicht vergessen werden.“</p>
+                  <p>„[…] mit einem beeindruckenden Blick über das morgendliche München belohnt – ein Moment, den wir <mark>so schnell nicht vergessen</mark> werden.“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.instagram.com/p/DbvTshdghUv/">@towerfirefighter_freystadt</a> auf Instagram über Munich Sunrise 2026
@@ -140,7 +140,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Absolut sportliche Höchstleistung - klare Empfehlung!“</p>
+                  <p>„Absolut sportliche Höchstleistung - <mark>klare Empfehlung</mark>!“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.instagram.com/p/CyxjjtTsrZC/">@tfateamhamburg</a> auf Instagram über den Schanzenlauf Oberstdorf 2023
@@ -162,7 +162,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Besonders beeindruckend: Die Feuerwehrwertung wurde in voller Einsatzmontur und mit angeschlossenem Atemschutzgerät absolviert.“</p>
+                  <p>„<mark>Besonders beeindruckend</mark>: Die Feuerwehrwertung wurde in voller Einsatzmontur und mit angeschlossenem Atemschutzgerät absolviert.“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.feuerwehr-oberboihingen.de/berichte-reader/muensterlauf-2026-in-ulm.html">FF Oberboihingen</a> über den Münsterturmlauf Ulm 2026
@@ -184,7 +184,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Der Lauf über die Stiegen eines Münchner Hochhauses verlangte den Osttirolern alles ab.“</p>
+                  <p>„Der Lauf über die Stiegen eines Münchner Hochhauses <mark>verlangte den Osttirolern alles ab</mark>.“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.tt.com/artikel/30939079/33-stockwerke-in-sechseinhalb-minuten-feuerwehr-hopfgarten-holt-stockerlplatz">Tiroler Tageszeitung</a> über Munich Sunrise 2026
@@ -206,7 +206,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Ein großes Dankeschön an die Organisatoren für die gelungene Veranstaltung […]“</p>
+                  <p>„Ein großes Dankeschön an die Organisatoren für die <mark class="special">gelungene Veranstaltung</mark> […]“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.instagram.com/p/DbQ4I4oD5ve/">@feuerwehr_abtsgmuend</a> auf Instagram über Munich Sunrise 2026
@@ -228,7 +228,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Ein großes Dankeschön gilt den Organisatoren für die hervorragende und erstmalige Durchführung des Events […]“</p>
+                  <p>„Ein großes Dankeschön gilt den Organisatoren für die <mark>hervorragende und erstmalige Durchführung</mark> des Events […]“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.feuerwehr-aitrach.de/nachrichten-leser/schachmatt-ulm.html">Feuerwehr Aitrach</a> über Schachmatt Ulm 2025
@@ -250,7 +250,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Der Schachmatt-Lauf ist nicht nur eine sportliche Herausforderung, sondern auch eine hervorragende Gelegenheit, Teamgeist und Durchhaltevermögen unter Beweis zu stellen.“</p>
+                  <p>„Der Schachmatt-Lauf ist nicht nur eine sportliche Herausforderung, sondern auch eine hervorragende Gelegenheit, <mark>Teamgeist und Durchhaltevermögen</mark> unter Beweis zu stellen.“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://feuerwehr.konstanz.de/Aktuelles/Meldungen/2026/Feuerwehr-Konstanz-beim-2-Schachmatt-Lauf-in-Ulm-/">Feuerwehr Konstanz</a> über Schachmatt Ulm 2026
@@ -272,7 +272,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Feuerwehrmänner aus Luxemburg meistern außergewöhnliches Rennen“</p>
+                  <p>„Feuerwehrmänner aus Luxemburg meistern <mark>außergewöhnliches Rennen</mark>“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://www.lessentiel.lu/de/story/deutschland-feuerwehrmaenner-aus-luxemburg-meistern-aussergewoehnliches-rennen-103570640">L’essentiel</a> (Luxemburg) über den Münsterturmlauf Ulm 2026
@@ -294,7 +294,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Der gezeigte Ehrgeiz der teilnehmenden Teams, machte die Premiere des ersten Schanzenlaufes zu einem großen Erfolg.“</p>
+                  <p>„Der gezeigte Ehrgeiz der teilnehmenden Teams, machte die Premiere des ersten Schanzenlaufes zu einem <mark>großen Erfolg</mark>.“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   <a href="https://feuerwehr-oberstdorf.de/aktuelles/news/1-oberstdorfer-feuerwehr-schanzenlauf-voller-erfolg">Feuerwehr Oberstdorf</a> über den Schanzenlauf Oberstdorf 2023
@@ -316,7 +316,7 @@
               </figure>
               <div class="media-content">
                 <blockquote>
-                  <p>„Ich habe großen Respekt vor den hervorragenden Leistungen […]“</p>
+                  <p>„Ich habe <mark>großen Respekt</mark> vor den hervorragenden Leistungen […]“</p>
                 </blockquote>
                 <p class="is-size-7 has-text-grey">
                   Kreisbrandrat Michael Seger über den Schanzenlauf Oberstdorf 2023, in der <a href="/presse/brandwacht-6-2023-schanzenlauf.pdf">Brandwacht 6/2023</a>

@@ -74,6 +74,15 @@ mark.special {
   background-image: url(/highlight_green.svg);
 }
 
+/* Stimmen-Abschnitt: dezenter, Header ist schon farbig */
+.voices mark {
+  background-image: url(/highlight_grey.svg);
+}
+
+.voices mark.special {
+  background-image: url(/highlight_grey_dark.svg);
+}
+
 .title a {
   color: inherit;
   display: block;
