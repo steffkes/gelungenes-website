@@ -89,6 +89,19 @@ html {
   margin-bottom: 0.5rem;
 }
 
+.press > .column {
+  padding-bottom: 2rem;
+}
+
+.press .media-left img {
+  object-fit: cover;
+}
+
+.press .media-left img.logo {
+  object-fit: contain;
+  border-radius: 4px;
+}
+
 .series-link {
   margin-top: 1rem;
 }
