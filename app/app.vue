@@ -83,6 +83,12 @@ html {
   scroll-behavior: smooth;
 }
 
+.press blockquote {
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
 .series-link {
   margin-top: 1rem;
 }

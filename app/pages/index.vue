@@ -35,6 +35,132 @@
             <p>— Petra (FF Weingarten)</p>
           </div>
         </article>
+
+        <h2 class="title is-5 mt-6">Was andere schreiben</h2>
+
+        <div class="columns is-multiline press">
+          <div class="column is-half">
+            <blockquote>
+              <p>„[…] ein Wettkampf der Extraklasse.“</p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://www.wochenblatt-news.de/region-konstanz/konstanz/feuerwehr-konstanz-mit-top-platzierung-beim-ulmer-treppenlauf/"
+                >Wochenblatt Konstanz</a
+              >
+              über Schachmatt Ulm 2025
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>
+                „Besonders beeindruckend: Die Feuerwehrwertung wurde in voller
+                Einsatzmontur und mit angeschlossenem Atemschutzgerät
+                absolviert.“
+              </p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://www.feuerwehr-oberboihingen.de/berichte-reader/muensterlauf-2026-in-ulm.html"
+                >FF Oberboihingen</a
+              >
+              über den Münsterturmlauf Ulm 2026
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>
+                „Der Lauf über die Stiegen eines Münchner Hochhauses verlangte
+                den Osttirolern alles ab.“
+              </p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://www.tt.com/artikel/30939079/33-stockwerke-in-sechseinhalb-minuten-feuerwehr-hopfgarten-holt-stockerlplatz"
+                >Tiroler Tageszeitung</a
+              >
+              über Munich Sunrise 2026
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>
+                „Ein großes Dankeschön gilt den Organisatoren für die
+                hervorragende und erstmalige Durchführung des Events […]“
+              </p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://www.feuerwehr-aitrach.de/nachrichten-leser/schachmatt-ulm.html"
+                >Feuerwehr Aitrach</a
+              >
+              über Schachmatt Ulm 2025
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>
+                „Der Schachmatt-Lauf ist nicht nur eine sportliche
+                Herausforderung, sondern auch eine hervorragende Gelegenheit,
+                Teamgeist und Durchhaltevermögen unter Beweis zu stellen.“
+              </p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://feuerwehr.konstanz.de/Aktuelles/Meldungen/2026/Feuerwehr-Konstanz-beim-2-Schachmatt-Lauf-in-Ulm-/"
+                >Feuerwehr Konstanz</a
+              >
+              über Schachmatt Ulm 2026
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>„Feuerwehrmänner aus Luxemburg meistern außergewöhnliches Rennen“</p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://www.lessentiel.lu/de/story/deutschland-feuerwehrmaenner-aus-luxemburg-meistern-aussergewoehnliches-rennen-103570640"
+                >L’essentiel</a
+              >
+              (Luxemburg) über den Münsterturmlauf Ulm 2026
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>
+                „Der gezeigte Ehrgeiz der teilnehmenden Teams, machte die
+                Premiere des ersten Schanzenlaufes zu einem großen Erfolg.“
+              </p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              <a
+                href="https://feuerwehr-oberstdorf.de/aktuelles/news/1-oberstdorfer-feuerwehr-schanzenlauf-voller-erfolg"
+                >Feuerwehr Oberstdorf</a
+              >
+              über den Schanzenlauf Oberstdorf 2023
+            </p>
+          </div>
+          <div class="column is-half">
+            <blockquote>
+              <p>
+                „Ich habe großen Respekt vor den hervorragenden Leistungen […]“
+              </p>
+            </blockquote>
+            <p class="is-size-7 has-text-grey">
+              Kreisbrandrat Michael Seger über den Schanzenlauf Oberstdorf 2023,
+              in der
+              <a href="/presse/brandwacht-6-2023-schanzenlauf.pdf"
+                >Brandwacht 6/2023</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <p class="is-size-7 has-text-grey">
+          Über die Wettkämpfe berichteten unter anderem BR24, Brisant, das SWR,
+          die Brandwacht, die Tiroler Tageszeitung, L’essentiel, ulm-news und
+          das Wochenblatt.
+        </p>
       </div>
     </div>
   </section>
