@@ -4,6 +4,19 @@
 // direkt an Stefan geschickt. `image` ist optional. `quote` und `source` sind HTML.
 // Je sechs Stimmen ergeben eine Seite im Slider: pro Seite möglichst viele
 // verschiedene Wettkämpfe mischen.
+
+// Namen, wie sie in `source` stehen. Der Schlüssel (`event`) ist auch die id des
+// Abschnitts auf der Seite, im Slider springt der Name dorthin.
+export const eventNames = {
+  "fire-trail-nesselwang": "Fire Trail Nesselwang",
+  "muensterturmlauf-ulm": "Münsterturmlauf Ulm",
+  "munich-sunrise": "Munich Sunrise",
+  "eskalation-frankfurt": "Eskalation Frankfurt",
+  "eskalation-essen": "Eskalation Essen",
+  "schanzenlauf-oberstdorf": "Schanzenlauf Oberstdorf",
+  "schachmatt-ulm": "Schachmatt Ulm",
+};
+
 export const voices = [
   // Seite 1
   {

@@ -31,7 +31,12 @@ function goTo(index) {
   <div class="voice-slider">
     <div ref="track" class="track" @scroll.passive="onScroll">
       <div v-for="(slide, i) in slides" :key="i" class="slide">
-        <VoiceQuote v-for="voice in slide" :key="voice.source" :voice="voice" />
+        <VoiceQuote
+          v-for="voice in slide"
+          :key="voice.source"
+          :voice="voice"
+          link-event
+        />
       </div>
     </div>
 

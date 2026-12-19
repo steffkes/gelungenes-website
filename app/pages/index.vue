@@ -137,7 +137,7 @@ import { voices } from "~/data/voices";
     </div>
   </div>
 
-  <div class="columns row reversed">
+  <div id="muensterturmlauf-ulm" class="columns row reversed">
     <div
       class="column image is-7"
       style="
@@ -170,7 +170,7 @@ import { voices } from "~/data/voices";
     </div>
   </div>
 
-  <div class="columns row">
+  <div id="munich-sunrise" class="columns row">
     <div
       class="column image is-7"
       style="
@@ -364,7 +364,7 @@ import { voices } from "~/data/voices";
     </div>
   </section>
 
-  <div class="columns row past">
+  <div id="schanzenlauf-oberstdorf" class="columns row past">
     <div
       class="column image is-7"
       style="
@@ -399,7 +399,7 @@ import { voices } from "~/data/voices";
     </div>
   </div>
 
-  <div class="columns row reversed past">
+  <div id="schachmatt-ulm" class="columns row reversed past">
     <div
       class="column image is-7"
       style="background-image: url(images/schachmatt-ulm.jpg)"
