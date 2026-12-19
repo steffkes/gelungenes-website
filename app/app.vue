@@ -81,12 +81,12 @@ mark.special {
   background-image: url(/highlight_green.svg);
 }
 
-/* Stimmen-Abschnitt: dezenter, Header ist schon farbig */
-.voices mark {
+/* Stimmen: dezenterer Textmarker */
+.voice mark {
   background-image: url(/highlight_grey.svg);
 }
 
-.voices mark.special {
+.voice mark.special {
   background-image: url(/highlight_grey_dark.svg);
 }
 
@@ -99,7 +99,7 @@ html {
   scroll-behavior: smooth;
 }
 
-.press blockquote {
+.voice blockquote {
   font-size: 1.1rem;
   font-style: italic;
   margin-bottom: 0.5rem;
@@ -109,17 +109,25 @@ html {
   padding-bottom: 2rem;
 }
 
-.press .media-left img {
+.voice .media-right img {
   object-fit: cover;
 }
 
-.press .media-left img.logo {
+.voice .media-right img.logo {
   object-fit: contain;
   border-radius: 4px;
 }
 
+.direct-voice {
+  margin-bottom: 1.5rem;
+}
+
 .event-voices {
-  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.event-voices details {
+  margin-top: 0.75rem;
 }
 
 .event-voices summary {

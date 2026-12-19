@@ -33,16 +33,13 @@ import { voices } from "~/data/voices";
           <p>Anspruchsvoll. Ungewöhnlich. Ziemlich gelungen.</p>
         </div>
 
-        <article class="message mt-5">
-          <div class="message-body">
-            <blockquote>
-              <p>
-                Deine Wettkämpfe sind <mark>immer was Besonderes</mark> […]
-              </p>
-            </blockquote>
-            <p>— Petra (FF Weingarten)</p>
-          </div>
-        </article>
+        <VoiceQuote
+          class="mt-5 direct-voice"
+          :voice="{
+            quote: '„Deine Wettkämpfe sind <mark>immer was Besonderes</mark> […]“',
+            source: 'Petra (FF Weingarten)',
+          }"
+        />
 
       </div>
     </div>
@@ -129,6 +126,8 @@ import { voices } from "~/data/voices";
         </h2>
         <p class="years is-size-6 has-text-grey">seit 2025</p>
 
+        <EventVoices event="fire-trail-nesselwang" />
+
         <p>
           Feuerwehrsport raus aus dem Gebäude und rauf auf den Berg: vom
           Explorer Hotel über den Wasserfallweg und durch die Bayernkurve
@@ -136,8 +135,6 @@ import { voices } from "~/data/voices";
           Mit kompletter Ausrüstung, gegen die Uhr. Die Strecke ist öffentlich
           zugänglich, wer anfeuern will, steht direkt am Weg.
         </p>
-
-        <EventVoices event="fire-trail-nesselwang" />
 
         <p class="series-link">
           <small
@@ -168,6 +165,8 @@ import { voices } from "~/data/voices";
         </h2>
         <p class="years is-size-6 has-text-grey">seit 2026</p>
 
+        <EventVoices event="muensterturmlauf-ulm" />
+
         <p>
           Der zweithöchste Kirchturm der Welt, von innen: 560 Stufen und eine
           Wendeltreppe vom Münsterplatz hinauf zum zweiten Kranz, 102
@@ -175,8 +174,6 @@ import { voices } from "~/data/voices";
           Atemschutz, Einzelstart alle 30 Sekunden. Bei der ersten Ausgabe 2026
           war der Schnellste nach 4:49 Minuten oben.
         </p>
-
-        <EventVoices event="muensterturmlauf-ulm" />
       </section>
     </div>
   </div>
@@ -198,16 +195,7 @@ import { voices } from "~/data/voices";
         </h2>
         <p class="years is-size-6 has-text-grey">seit 2026</p>
 
-        <article class="message">
-          <div class="message-body">
-            <blockquote>
-              <p>
-                Danke es war Mega schön heute! <mark>Genau meine Uhrzeit.</mark>
-              </p>
-            </blockquote>
-            <p>— Jasmin (FF Seukendorf)</p>
-          </div>
-        </article>
+        <EventVoices event="munich-sunrise" />
 
         <p>
           Treppenlauf in den Sonnenaufgang: 32 Stockwerke in den Highlight
@@ -215,8 +203,6 @@ import { voices } from "~/data/voices";
           Zweiertrupp und entsprechend früh. Oben wartet München ohne Filter,
           danach Kaffee. 2026 ging der Sieg an ein Team aus Slowenien.
         </p>
-
-        <EventVoices event="munich-sunrise" />
       </section>
     </div>
   </div>
@@ -237,14 +223,7 @@ import { voices } from "~/data/voices";
         </h2>
         <p class="years is-size-6 has-text-grey">ab 2027</p>
 
-        <article class="message">
-          <div class="message-body">
-            <blockquote>
-              <p>Ja bist du deppert 🙈</p>
-            </blockquote>
-            <p>— Marcus (FF Taufkirchen/Vils)</p>
-          </div>
-        </article>
+        <EventVoices event="eskalation-frankfurt" />
 
         <p>
           Hochhäuser, Skiflugschanzen, Kirchtürme: alles schon gelaufen. Bei
@@ -343,14 +322,7 @@ import { voices } from "~/data/voices";
           <a href="//eskalation-essen.de">Eskalation <span>Essen</span></a>
         </h2>
 
-        <article class="message">
-          <div class="message-body">
-            <blockquote>
-              <p>Das ist mal ne <mark>wilde Sache</mark> 🦾</p>
-            </blockquote>
-            <p>— Manuel (BwF Laupheim)</p>
-          </div>
-        </article>
+        <EventVoices event="eskalation-essen" />
 
         <p>
           Die längste freistehende Rolltreppe Deutschlands: 58 Meter lang, 24
@@ -420,18 +392,7 @@ import { voices } from "~/data/voices";
         </h2>
         <p class="years is-size-6 has-text-grey">2023</p>
 
-        <article class="message">
-          <div class="message-body">
-            <blockquote cite="https://www.schanzenlauf-oberstdorf.de">
-              <p>
-                Ich würde mal vorsichtig behaupten, das war
-                <mark>einer der härtesten Treppenläufe</mark>, den die
-                (Feuerwehrsport-) Welt zu bieten hat 🙈
-              </p>
-            </blockquote>
-            <p>— Alex (BF Bremen)</p>
-          </div>
-        </article>
+        <EventVoices event="schanzenlauf-oberstdorf" />
 
         <p>
           Über 1.000 Stufen, 162 Höhenmeter und 412 Meter Strecke: die
@@ -442,8 +403,6 @@ import { voices } from "~/data/voices";
           Schanzenlauf 2023 organisiert, inzwischen richtet ihn die Feuerwehr
           Oberstdorf selbst aus.
         </p>
-
-        <EventVoices event="schanzenlauf-oberstdorf" />
       </section>
     </div>
   </div>
@@ -462,14 +421,7 @@ import { voices } from "~/data/voices";
         </h2>
         <p class="years is-size-6 has-text-grey">2024 – 2026</p>
 
-        <article class="message">
-          <div class="message-body">
-            <blockquote cite="https://www.schachmatt-ulm.de">
-              <p>Es tut schon weh, aber <mark>ist irgendwie geil</mark>.</p>
-            </blockquote>
-            <p>— Lukas (BF Ulm)</p>
-          </div>
-        </article>
+        <EventVoices event="schachmatt-ulm" />
 
         <p>
           Zwei Treppenhäuser nebeneinander, 18 Stockwerke, immer zwei Teams im
@@ -478,8 +430,6 @@ import { voices } from "~/data/voices";
           Beinen. Gelaufen wurde im Zweierteam, in kompletter Einsatzkleidung
           mit Atemschutzgerät. Am Start waren über 100 Teams.
         </p>
-
-        <EventVoices event="schachmatt-ulm" />
       </section>
     </div>
   </div>
@@ -501,17 +451,13 @@ import { voices } from "~/data/voices";
       <div class="column is-10 is-offset-1">
         <h2 class="title">Stefan <span>Matheis</span></h2>
 
-        <article class="message">
-          <div class="message-body">
-            <blockquote>
-              <p>
-                War eine <mark>echt coole Geschichte</mark> mit einer neuen
-                Unbekannten ;-)
-              </p>
-            </blockquote>
-            <p>— Armin (Feuerwehr Rednitzhembach) über Schachmatt Ulm</p>
-          </div>
-        </article>
+        <VoiceQuote
+          class="direct-voice"
+          :voice="{
+            quote: '„War eine <mark>echt coole Geschichte</mark> mit einer neuen Unbekannten ;-)“',
+            source: 'Armin (Feuerwehr Rednitzhembach) über Schachmatt Ulm',
+          }"
+        />
 
         <p>
           Hinter Gelungenes steckt Stefan Matheis, selbst Feuerwehrmann, seit
@@ -526,16 +472,13 @@ import { voices } from "~/data/voices";
           sage, probiere ich es einfach mal aus.“
         </p>
 
-        <article class="message mt-4">
-          <div class="message-body">
-            <blockquote>
-              <p>
-                Cool, du hast aber auch <mark>immer verrückte Ideen.</mark> 👍🏻
-              </p>
-            </blockquote>
-            <p>— Kai (Kreisfeuerwehr Northeim)</p>
-          </div>
-        </article>
+        <VoiceQuote
+          class="mt-4 direct-voice"
+          :voice="{
+            quote: '„Cool, du hast aber auch <mark>immer verrückte Ideen.</mark> 👍🏻“',
+            source: 'Kai (Kreisfeuerwehr Northeim)',
+          }"
+        />
 
         <p class="mt-4">
           Ein Dank von ganzem Herzen geht an die, mit denen Stefan jede neue
