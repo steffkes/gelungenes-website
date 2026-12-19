@@ -1,3 +1,7 @@
+<script setup>
+import { voices } from "~/data/voices";
+</script>
+
 <template>
   <section class="section py-6">
     <div class="columns">
@@ -60,269 +64,12 @@
     <div class="columns">
       <div class="column is-10 is-offset-1">
         <div class="columns is-multiline is-variable is-8 press">
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="is-rounded"
-                    src="/images/stimmen/e_langenhahn.jpg"
-                    alt="Profilbild @e_langenhahn"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Ein absolut genialer Wettkampf mit einem <mark>unglaublich kreativen Konzept</mark>!“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.instagram.com/reel/DGOLJejsxPf/">@e_langenhahn</a> auf Instagram über Schachmatt Ulm 2025
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="is-rounded"
-                    src="/images/stimmen/hagen.fire.jpg"
-                    alt="Profilbild @hagen.fire"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Eine durchaus <mark class="special">gelungene Veranstaltung</mark> von Anfang bis Ende – vielen Dank, Stefan, für die Möglichkeit!“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.instagram.com/p/DQJjUUICKqr/">@hagen.fire</a> auf Instagram über den Fire Trail Nesselwang 2025
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="is-rounded"
-                    src="/images/stimmen/towerfirefighter_freystadt.jpg"
-                    alt="Profilbild @towerfirefighter_freystadt"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„[…] mit einem beeindruckenden Blick über das morgendliche München belohnt – ein Moment, den wir <mark>so schnell nicht vergessen</mark> werden.“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.instagram.com/p/DbvTshdghUv/">@towerfirefighter_freystadt</a> auf Instagram über Munich Sunrise 2026
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="is-rounded"
-                    src="/images/stimmen/tfateamhamburg.jpg"
-                    alt="Profilbild @tfateamhamburg"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Absolut sportliche Höchstleistung - <mark>klare Empfehlung</mark>!“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.instagram.com/p/CyxjjtTsrZC/">@tfateamhamburg</a> auf Instagram über den Schanzenlauf Oberstdorf 2023
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-ff-oberboihingen.png"
-                    alt="Logo FF Oberboihingen"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„<mark>Besonders beeindruckend</mark>: Die Feuerwehrwertung wurde in voller Einsatzmontur und mit angeschlossenem Atemschutzgerät absolviert.“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.feuerwehr-oberboihingen.de/berichte-reader/muensterlauf-2026-in-ulm.html">FF Oberboihingen</a> über den Münsterturmlauf Ulm 2026
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-tiroler-tageszeitung.png"
-                    alt="Logo Tiroler Tageszeitung"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Der Lauf über die Stiegen eines Münchner Hochhauses <mark>verlangte den Osttirolern alles ab</mark>.“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.tt.com/artikel/30939079/33-stockwerke-in-sechseinhalb-minuten-feuerwehr-hopfgarten-holt-stockerlplatz">Tiroler Tageszeitung</a> über Munich Sunrise 2026
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="is-rounded"
-                    src="/images/stimmen/feuerwehr_abtsgmuend.jpg"
-                    alt="Profilbild @feuerwehr_abtsgmuend"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Ein großes Dankeschön an die Organisatoren für die <mark class="special">gelungene Veranstaltung</mark> […]“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.instagram.com/p/DbQ4I4oD5ve/">@feuerwehr_abtsgmuend</a> auf Instagram über Munich Sunrise 2026
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-feuerwehr-aitrach.png"
-                    alt="Logo Feuerwehr Aitrach"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Ein großes Dankeschön gilt den Organisatoren für die <mark>hervorragende und erstmalige Durchführung</mark> des Events […]“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.feuerwehr-aitrach.de/nachrichten-leser/schachmatt-ulm.html">Feuerwehr Aitrach</a> über Schachmatt Ulm 2025
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-feuerwehr-konstanz.png"
-                    alt="Logo Feuerwehr Konstanz"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Der Schachmatt-Lauf ist nicht nur eine sportliche Herausforderung, sondern auch eine hervorragende Gelegenheit, <mark>Teamgeist und Durchhaltevermögen</mark> unter Beweis zu stellen.“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://feuerwehr.konstanz.de/Aktuelles/Meldungen/2026/Feuerwehr-Konstanz-beim-2-Schachmatt-Lauf-in-Ulm-/">Feuerwehr Konstanz</a> über Schachmatt Ulm 2026
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-lessentiel.png"
-                    alt="Logo L’essentiel"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Feuerwehrmänner aus Luxemburg meistern <mark>außergewöhnliches Rennen</mark>“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://www.lessentiel.lu/de/story/deutschland-feuerwehrmaenner-aus-luxemburg-meistern-aussergewoehnliches-rennen-103570640">L’essentiel</a> (Luxemburg) über den Münsterturmlauf Ulm 2026
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-feuerwehr-oberstdorf.png"
-                    alt="Logo Feuerwehr Oberstdorf"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Der gezeigte Ehrgeiz der teilnehmenden Teams, machte die Premiere des ersten Schanzenlaufes zu einem <mark>großen Erfolg</mark>.“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  <a href="https://feuerwehr-oberstdorf.de/aktuelles/news/1-oberstdorfer-feuerwehr-schanzenlauf-voller-erfolg">Feuerwehr Oberstdorf</a> über den Schanzenlauf Oberstdorf 2023
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="column is-half">
-            <div class="media">
-              <figure class="media-left">
-                <p class="image is-48x48">
-                  <img
-                    class="logo"
-                    src="/images/stimmen/logo-brandwacht.png"
-                    alt="Logo Brandwacht"
-                    loading="lazy"
-                  />
-                </p>
-              </figure>
-              <div class="media-content">
-                <blockquote>
-                  <p>„Ich habe <mark>großen Respekt</mark> vor den hervorragenden Leistungen […]“</p>
-                </blockquote>
-                <p class="is-size-7 has-text-grey">
-                  Kreisbrandrat Michael Seger über den Schanzenlauf Oberstdorf 2023, in der <a href="/presse/brandwacht-6-2023-schanzenlauf.pdf">Brandwacht 6/2023</a>
-                </p>
-              </div>
-            </div>
+          <div
+            v-for="voice in voices"
+            :key="voice.source"
+            class="column is-half"
+          >
+            <VoiceQuote :voice="voice" />
           </div>
         </div>
 
@@ -390,6 +137,8 @@
           zugänglich, wer anfeuern will, steht direkt am Weg.
         </p>
 
+        <EventVoices event="fire-trail-nesselwang" />
+
         <p class="series-link">
           <small
             ><a href="#fire-trail-immenstadt">Auch in Immenstadt →</a></small
@@ -426,6 +175,8 @@
           Atemschutz, Einzelstart alle 30 Sekunden. Bei der ersten Ausgabe 2026
           war der Schnellste nach 4:49 Minuten oben.
         </p>
+
+        <EventVoices event="muensterturmlauf-ulm" />
       </section>
     </div>
   </div>
@@ -464,6 +215,8 @@
           Zweiertrupp und entsprechend früh. Oben wartet München ohne Filter,
           danach Kaffee. 2026 ging der Sieg an ein Team aus Slowenien.
         </p>
+
+        <EventVoices event="munich-sunrise" />
       </section>
     </div>
   </div>
@@ -689,6 +442,8 @@
           Schanzenlauf 2023 organisiert, inzwischen richtet ihn die Feuerwehr
           Oberstdorf selbst aus.
         </p>
+
+        <EventVoices event="schanzenlauf-oberstdorf" />
       </section>
     </div>
   </div>
@@ -723,6 +478,8 @@
           Beinen. Gelaufen wurde im Zweierteam, in kompletter Einsatzkleidung
           mit Atemschutzgerät. Am Start waren über 100 Teams.
         </p>
+
+        <EventVoices event="schachmatt-ulm" />
       </section>
     </div>
   </div>

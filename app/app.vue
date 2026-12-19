@@ -118,6 +118,19 @@ html {
   border-radius: 4px;
 }
 
+.event-voices {
+  margin-top: 1rem;
+}
+
+.event-voices summary {
+  cursor: pointer;
+  font-size: 0.875em;
+}
+
+.event-voices .media {
+  margin-top: 1rem;
+}
+
 .thanks .flags {
   display: block;
   margin-top: 0.4rem;
