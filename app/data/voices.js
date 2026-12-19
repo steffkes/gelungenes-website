@@ -2,7 +2,10 @@
 // Beim Wettkampf (`event`) steht die erste passende Stimme offen (oder die mit
 // `lead`), alle weiteren lassen sich darunter ausklappen. Stimmen ohne Link wurden
 // direkt an Stefan geschickt. `image` ist optional. `quote` und `source` sind HTML.
+// Je sechs Stimmen ergeben eine Seite im Slider: pro Seite möglichst viele
+// verschiedene Wettkämpfe mischen.
 export const voices = [
+  // Seite 1
   {
     event: 'eskalation-frankfurt',
     quote: '„Ja bist du deppert 🙈“',
@@ -45,6 +48,7 @@ export const voices = [
     quote: '„Ein großes Dankeschön an die Organisatoren für die <mark class="special">gelungene Veranstaltung</mark> […]“',
     source: '<a href="https://www.instagram.com/p/DbQ4I4oD5ve/">@feuerwehr_abtsgmuend</a> über Munich Sunrise 2026',
   },
+  // Seite 2
   {
     event: 'schachmatt-ulm',
     lead: true,
@@ -86,6 +90,7 @@ export const voices = [
     quote: '„Danke es war Mega schön heute! <mark>Genau meine Uhrzeit.</mark>“',
     source: 'Jasmin (FF Seukendorf) über Munich Sunrise',
   },
+  // Seite 3
   {
     event: 'munich-sunrise',
     image: '/images/stimmen/logo-tiroler-tageszeitung.png',

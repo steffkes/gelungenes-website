@@ -60,15 +60,7 @@ import { voices } from "~/data/voices";
   <section class="section py-6 voices">
     <div class="columns">
       <div class="column is-10 is-offset-1">
-        <div class="columns is-multiline is-variable is-8 press">
-          <div
-            v-for="voice in voices"
-            :key="voice.source"
-            class="column is-half"
-          >
-            <VoiceQuote :voice="voice" />
-          </div>
-        </div>
+        <VoiceSlider :voices="voices" />
 
         <p class="thanks is-size-5 mb-5">
           Ein großes Dankeschön an alle, die bisher bei uns am Start waren – aus

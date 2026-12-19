@@ -105,10 +105,6 @@ html {
   margin-bottom: 0.5rem;
 }
 
-.press > .column {
-  padding-bottom: 2rem;
-}
-
 .voice .media-right img {
   object-fit: cover;
 }
